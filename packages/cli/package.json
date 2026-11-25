@@ -38,6 +38,6 @@
     "@dmfaster/sdk": "2.7.8"
   },
   "devDependencies": {
-    "@types/node": "24.13.3"
+    "@types/node": "26.6.6"
   }
 }
